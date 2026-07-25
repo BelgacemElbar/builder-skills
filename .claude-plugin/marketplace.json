@@ -1,0 +1,15 @@
+{
+  "name": "builder-skills",
+  "owner": {
+    "name": "Belgacem Elbar",
+    "url": "https://github.com/BelgacemElbar"
+  },
+  "description": "Six practical skills for AI coding agents: brutal-but-accurate code review, security paranoia, pre-deploy checks, better commits, cost-risk scanning, and Socratic debugging.",
+  "plugins": [
+    {
+      "name": "builder-skills",
+      "source": ".",
+      "description": "roast-my-code, paranoid-security, ship-it-checklist, commit-craft, cost-guard, rubber-duck — six skills for shipping better and safer."
+    }
+  ]
+}

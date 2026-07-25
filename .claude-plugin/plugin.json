@@ -1,0 +1,9 @@
+{
+  "name": "builder-skills",
+  "description": "Six practical skills for AI coding agents: brutal-but-accurate code review, security paranoia, pre-deploy checks, better commits, cost-risk scanning, and Socratic debugging.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Belgacem Elbar",
+    "url": "https://github.com/BelgacemElbar"
+  }
+}
